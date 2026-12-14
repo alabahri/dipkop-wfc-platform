@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-cream: #FAF9F6;
+  --dipkop-green: #1D3C2D;
+}
+
+body {
+  background-color: #FAF9F6;
+  color: #182C21;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Compact desktop height lock adjustments (e.g., 1280x720) */
+@media (min-width: 1024px) and (max-height: 760px) {
+  .dipkop-shell {
+    padding: 10px 24px 12px;
+  }
+  .dipkop-topbar {
+    height: 52px;
+    margin-bottom: 10px;
+  }
+  .dipkop-summary-card {
+    padding: 20px;
+  }
+  .dipkop-summary-divider {
+    margin: 14px 0;
+  }
+  .dipkop-legend-list {
+    gap: 11px;
+  }
+  .dipkop-center-card {
+    padding: 14px 18px;
+  }
+  .dipkop-toggle {
+    height: 36px;
+    margin-bottom: 8px;
+  }
+  .dipkop-right-col {
+    gap: 10px;
+  }
+  .dipkop-status-card {
+    padding: 12px 18px;
+  }
+  .dipkop-status-heading {
+    font-size: 17px;
+    margin-bottom: 4px;
+  }
+  .dipkop-info-card {
+    padding: 11px 16px;
+  }
+  .dipkop-info-text {
+    font-size: 12.5px;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(27, 58, 45, 0.2);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(27, 58, 45, 0.35);
+}
+
+/* KaTeX alignment polish inside chat prose */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5rem 0;
+}

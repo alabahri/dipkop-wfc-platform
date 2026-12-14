@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.vercel/
+data/
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+tsconfig.tsbuildinfo
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: dipkop_wfc
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: dipkop_pg_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./supabase/migrations/001_initial_schema.sql:/docker-entrypoint-initdb.d/001_initial_schema.sql:ro
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      - postgres
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: postgresql://postgres:dipkop_pg_password@postgres:5432/dipkop_wfc
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OPENROUTER_SITE_URL: ${OPENROUTER_SITE_URL:-http://localhost:3000}
+      AI_ZDR_ONLY: ${AI_ZDR_ONLY:-true}
+      APP_SECRET: ${APP_SECRET:-change-this-in-production}
+    volumes:
+      - app_uploads:/app/data
+
+volumes:
+  pg_data:
+  app_uploads:
