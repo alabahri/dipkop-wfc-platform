@@ -1,5 +1,6 @@
 # DIPKOP WFC Platform — Real-Time Table Management & Multi-Model AI Portal
 
+[![CI](https://github.com/alabahri/dipkop-wfc-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/alabahri/dipkop-wfc-platform/actions/workflows/ci.yml)
 ![Next.js 15](https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
